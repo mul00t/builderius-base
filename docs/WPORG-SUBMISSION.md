@@ -19,7 +19,7 @@
 2. Auf https://wordpress.org/themes/upload/ einloggen.
 3. `dist/builderius-base.zip` hochladen.
    - Theme-Name: `Builderius Base`
-   - Contributors (readme.txt): `mul00t` — **muss** dem wp.org-Benutzernamen entsprechen;
+   - Contributors (readme.txt): `muloot` — **muss** dem wp.org-Benutzernamen entsprechen;
      ggf. vor Upload anpassen.
 4. Review abwarten (Theme Queue; kann Tage bis Wochen dauern).
 5. Nach Freigabe: `readme.txt` `Contributors` + ggf. `Theme URI`/`Author URI` auf den

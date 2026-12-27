@@ -1,5 +1,5 @@
 === Builderius Base ===
-Contributors: mul00t
+Contributors: muloot
 Tags: one-column, translation-ready
 Requires at least: 6.1
 Tested up to: 7.2
