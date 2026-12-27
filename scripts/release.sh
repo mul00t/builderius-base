@@ -36,7 +36,7 @@ fi
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 cp -r "$ROOT" "$TMP/builderius-base"
-rm -rf "$TMP/builderius-base/.git" "$TMP/builderius-base/.gitignore" "$TMP/builderius-base/scripts"
+rm -rf "$TMP/builderius-base/.git" "$TMP/builderius-base/.gitignore" "$TMP/builderius-base/scripts" "$TMP/builderius-base/dist"
 (cd "$TMP" && zip -q -r "$TMP/builderius-base.zip" builderius-base)
 
 # 4. Commit, Tag, Push, Release

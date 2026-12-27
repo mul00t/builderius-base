@@ -1,7 +1,8 @@
 /*
 Theme Name: Builderius Base
-Description: Minimal carrier theme for Builderius projects. All design (Global CSS, header, footer, templates, components) lives in Builderius; this theme only provides the WordPress foundations and a plain fallback.
-Version: 1.0.2
+Theme URI: https://github.com/mul00t/builderius-base
+Description: A minimal carrier theme for Builderius. It ships only WordPress foundations and a plain fallback template, so all design (global CSS, headers, footers, templates, components) lives in Builderius.
+Version: 1.1.0
 Requires at least: 6.1
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -10,5 +11,94 @@ Author URI: https://abdalrahman.dev
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: builderius-base
+Tags: one-column, translation-ready
 Update URI: https://github.com/mul00t/builderius-base
 */
+
+/* Fallback styles only. Builderius pages load their own global CSS. */
+
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+.skip-link:focus {
+	background: #fff;
+	clip: auto;
+	clip-path: none;
+	color: #1f2a24;
+	display: block;
+	font-size: 1rem;
+	height: auto;
+	left: 1rem;
+	padding: 0.75rem 1rem;
+	position: fixed;
+	top: 1rem;
+	width: auto;
+	z-index: 100000;
+}
+
+.bb-main {
+	margin: 3rem auto;
+	max-width: 48rem;
+	padding: 0 1.25rem;
+}
+
+.bb-entry {
+	margin-bottom: 3rem;
+}
+
+.bb-entry__title {
+	line-height: 1.2;
+}
+
+.bb-entry__thumbnail img {
+	display: block;
+	height: auto;
+	max-width: 100%;
+}
+
+.bb-page-links {
+	margin-top: 1.5rem;
+}
+
+.alignleft {
+	float: left;
+	margin: 0 1.5rem 1rem 0;
+}
+
+.alignright {
+	float: right;
+	margin: 0 0 1rem 1.5rem;
+}
+
+.aligncenter {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.wp-caption {
+	max-width: 100%;
+}
+
+.wp-caption-text,
+.gallery-caption {
+	font-size: 0.875rem;
+}
+
+.sticky {
+	display: block;
+}
+
+.bypostauthor {
+	display: block;
+}
