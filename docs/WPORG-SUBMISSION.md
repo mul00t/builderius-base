@@ -1,6 +1,9 @@
 # Builderius Base — wordpress.org-Einreichung
 
 ## Stand
+- **Eingereicht 27.12.2026** durch Omar (`muloot`): Ticket
+  https://themes.trac.wordpress.org/ticket/308073 — Automated Theme Scanning: **Pass**,
+  Review ausstehend. Erst nach Approval erscheint `builderius-base` im Theme-Verzeichnis.
 - Version im Repo: **1.1.0** (Tag `v1.1.0`, GitHub-Release mit `builderius-base.zip`).
 - Einreichungs-ZIP: `dist/builderius-base.zip` (aus `scripts/build-wporg.sh`).
   Inhalt: `style.css`, `readme.txt`, `index.php`, `header.php`, `footer.php`,
@@ -13,17 +16,11 @@
   Die 14 Empfehlungen sind bewusst offen (Kommentare, Block-Patterns,
   Editor-Style, Widgets, Nav-Menüs — das Theme ist ein Carrier-Theme).
 
-## Vor der Einreichung (manuell, durch Omar)
-1. **WordPress.org-Konto** anlegen oder einloggen: https://login.wordpress.org/register/
-   (Der Name `mul00t` ist auf wordpress.org noch frei/nicht registriert.)
-2. Auf https://wordpress.org/themes/upload/ einloggen.
-3. `dist/builderius-base.zip` hochladen.
-   - Theme-Name: `Builderius Base`
-   - Contributors (readme.txt): `muloot` — **muss** dem wp.org-Benutzernamen entsprechen;
-     ggf. vor Upload anpassen.
-4. Review abwarten (Theme Queue; kann Tage bis Wochen dauern).
-5. Nach Freigabe: `readme.txt` `Contributors` + ggf. `Theme URI`/`Author URI` auf den
-   wp.org-Slug zeigen lassen, Version gepflegt hochladen.
+## Vor der Einreichung (erledigt 27.12.2026)
+1. WordPress.org-Konto `muloot` (Omar Abd Alrahman, abdalrahman.dev) ist eingeloggt;
+   `Contributors` in `readme.txt` auf `muloot` geändert (Commit `1c897bb`).
+2. Auf https://wordpress.org/themes/upload/ eingeloggt hochgeladen.
+3. Theme-Name: `Builderius Base`; 9 Dateien, 29 KB.
 
 ## Was das Theme mitbringt
 - `title-tag`, `post-thumbnails`, `automatic-feed-links`, `html5`,
@@ -36,7 +33,11 @@
   `should_load_block_assets_on_demand` false; `wp-block-library`, `global-styles`,
   `classic-theme-styles` dequeued).
 
-## Offene Punkte / spätere Updates
-- `Contributors` in `readme.txt` mit wp.org-Benutzername abgleichen.
-- Optional: Theme-URI auf wp.org-Profil umstellen.
-- Screenshot: 1200×900, 4:3, 8-Bit-RGB, kein Werbetext/URL.
+## Nach der Einreichung
+1. Review-Ticket 308073 und E-Mail auf `omar@…` beobachten (Reviewer-Feedback).
+2. Bei Auflagen: Fix + Version in `style.css`/`readme.txt` erhöhen, ZIP neu bauen und
+   erneut auf https://wordpress.org/themes/upload/ hochladen (Theme-Update).
+3. Nach Freigabe: `Theme URI` ggf. auf https://wordpress.org/themes/builderius-base/ setzen,
+   `Author URI` bleibt https://abdalrahman.dev.
+4. Für Updates künftig: wp.org-Login und Theme-Update-Upload. Löscht nicht: Theme-
+   Entwicklung bleibt im GitHub-Repo.
